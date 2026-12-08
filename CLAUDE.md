@@ -119,6 +119,11 @@ answer or approval before doing anything else. Never skip a STOP point.
 8. **Implementation.** Implement the feature and the automated tests from the approved test cases,
    open a PR (following the PR checklist), and **STOP** for the user's review.
 
+## Working rules (owner's standing rules)
+1. **No role-play.** Do not imitate an expert's tone or filler. Explain conclusions in plain, clear language.
+2. **Methodology first.** Before a complex task, briefly name the concrete tools, techniques, frameworks, checklists and quality criteria that best practice in this area uses.
+3. **Techniques, not style.** Apply those methods directly to the owner's inputs, based on facts, logic and verifiable criteria. If a number or threshold is chosen without data, say so.
+
 ## Hard rules
 - **Never push to `main` and never merge a pull request.** Every task goes through its own
   branch and PR; merging is the user's decision.
